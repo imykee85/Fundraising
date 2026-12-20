@@ -38,7 +38,8 @@ Build only what the platforms cannot do for us, for example:
 
 ## What this changes
 
-- The deck's "use of funds" split (40% product and engineering) is out of date. It should be rebuilt around running costs and growth.
+- Eclipse is built, but it still needs ongoing development: bug fixes, maintenance, and new features over time. The funds therefore cover three things: running the product, ongoing development, and growth.
+- The deck's "use of funds" split (40% product and engineering) is out of date. It should be rebuilt around running costs, ongoing development and growth, with the development share sized from a real roadmap and budget.
 - Pre-seed framing in the deck may not fit. Pitch it as funding to operate and grow a built product.
 - We need the monthly running cost to calculate runway: how many months $1M covers.
 
