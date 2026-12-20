@@ -34,6 +34,13 @@ Build only what the platforms cannot do for us, for example:
 - **Funding types:** All of them: donations, pre-orders, equity, and grants.
 - **Target:** About $1M total.
 - **Deadline:** None. We raise on a rolling basis.
+- **Stage:** Eclipse's product is fully built. The money is needed to run it (operations, hosting, team, marketing), not to build it. This makes it closer to a growth or operating round than a pre-seed round.
+
+## What this changes
+
+- The deck's "use of funds" split (40% product and engineering) is out of date. It should be rebuilt around running costs and growth.
+- Pre-seed framing in the deck may not fit. Pitch it as funding to operate and grow a built product.
+- We need the monthly running cost to calculate runway: how many months $1M covers.
 
 ## Implications and risks
 
